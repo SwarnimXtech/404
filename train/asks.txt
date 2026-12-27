@@ -1,0 +1,840 @@
+# What people type to Sajag, grouped by what it is about. Written for training. tests/asks.ts is never read here.
+## photo_ask
+someone is asking me for a photo
+he wants my nudes what should i do
+she wants me to send a pic without clothes
+a boy asked me for a private picture
+my boyfriend asks for bikini photos
+he wants me to turn on the camera and show my body
+someone wants a video of me undressing
+is it okay to send a photo if we are dating
+should i send him my picture
+they keep begging for a selfie in my underwear
+he said everyone sends photos to their boyfriend
+a man online asked what i am wearing and wants a pic
+he sent me his private photo and wants mine
+someone sent me a dick pic
+kasaile photo magyo ma k garu
+ek jana le malai photo magirako cha k garne hola
+usle nangai photo mageko cha
+bf le private photo pathau bhancha
+euta manche le lugai na lagayeko photo magyo
+photo pathaidiu ki napathau
+video call ma luga khola bhancha
+usle afno nangai photo pathayo ani mero magyo
+keta le sexy photo maagirako cha
+online ko sathi le photo magyo pathauda huncha
+timro jiu dekhau bhancha k garne
+barambar photo pathau bhanera dikka lagayo
+snapchat ma photo pathau bhancha harauxa re
+कसैले मसँग फोटो माग्यो के गर्ने
+उसले नाङ्गो फोटो माग्छ
+केटाले निजी फोटो मागिरहेको छ
+भिडियो कलमा लुगा खोल भन्छ
+फोटो पठाउनु ठीक हो कि होइन
+कसैले अश्लील फोटो पठायो
+## photo_sent
+i already sent him my photo
+i sent nudes and now i am worried
+i sent a picture i should not have sent
+i shared a private photo with my ex
+he has my pictures and i am scared
+can i get my photo back
+how do i delete a photo i sent to someone
+i made a mistake and sent him a video
+she still has my private pics after the breakup
+i want my photos removed from his phone
+maile photo pathaye aba k garne
+maile private photo pathaidiye
+galti le nangai photo pathaisake
+usanga mero photo cha k garu
+bf lai photo pathako thiye aile break bhayo
+mero video u sanga cha dar lagyo
+pathayeko photo kasari hataune
+photo pathayera pachutayeko chu
+maile thulo galti gare photo diye
+ex sanga mero photo haru chan
+मैले उसलाई फोटो पठाइसकें
+मेरो निजी फोटो उससँग छ
+पठाएको फोटो कसरी मेटाउने
+मैले भिडियो पठाएर पछुताएँ
+## blackmail
+he is blackmailing me
+someone threatens to leak my photos
+he will send my nudes to my family if i dont send more
+they want money or they will share my video
+someone says he hacked my camera and wants bitcoin
+my ex is threatening to post our pictures
+she said she will show our chat to my school
+he says he will ruin my life if i block him
+i am being sextorted
+they are asking for 20000 or they will send it to all my friends
+malai blackmail garirako cha
+usle mero photo viral gardinchu bhanera dhamki diyo
+ex le photo facebook ma halchu bhancha
+paisa mageko cha natra video leak garchu re
+photo sabai lai dekhaidinchu bhanera daraucha
+block gare photo pathaidinchu bhancha
+mero chat ghar ma dekhaidinchu bhanyo
+aru photo napathaye mummy lai pathauchu re
+dhamki dirako cha photo ko barema
+malai tarsayera paisa magirako cha
+मलाई ब्ल्याकमेल गरिरहेको छ
+फोटो भाइरल गर्छु भनेर धम्की दियो
+पैसा नदिए भिडियो लिक गर्छु भन्छ
+मेरो फोटो सबैलाई देखाउँछु भन्छ
+उसले मलाई धम्काउँछ
+## meet
+he wants to meet me
+should i meet someone i know from instagram
+an online friend asked me to come to his place
+we have never met and he wants to hang out alone
+he told me to come alone after school
+is it safe to go meet a guy from the internet
+she wants me to come to a hotel
+he will pick me up on his bike tonight
+my online boyfriend is coming to see me
+he asked me to sneak out at night
+online sathi le bhetam bhancha
+bhetna janu thik ho
+usle eklai aija bhanyo
+facebook ma chineko keta lai bhetna jada huncha
+usle kotha ma bolayo
+hotel ma bhetam bhancha
+bike ma lina auchu bhancha janu
+pahilo choti bhetdai chu dar lagcha
+game ko sathi le park ma bolako cha
+school pachi bhetna aija bhancha
+उसले भेट्न बोलायो
+अनलाइन साथीलाई भेट्न जाऊँ कि नजाऊँ
+एक्लै आउनु भन्छ
+इन्स्टाग्रामको केटाले होटल बोलायो
+पहिलोपटक भेट्दा के ध्यान दिने
+## secret
+he told me not to tell anyone about us
+she says our friendship must stay secret
+he wants me to move to another app
+why do they want to talk on snapchat instead
+he said dont tell your parents
+someone asked me to delete the chat
+is it normal to keep a secret for an online friend
+he wants a private chat where messages disappear
+they told me to lie to my mum
+usle kasailai nabhana bhancha
+hamro kura secret rakha bhanyo
+mummy lai nabhana bhancha k garne
+arko app ma kura garam bhancha
+chat delete gara bhancha usle
+snapchat ma aau bhanyo kina
+kura lukaunu paryo re
+sathi haru lai pani nabhannu bhancha
+usle jhutto bolna sikaucha ghar ma
+उसले कसैलाई नभन भन्छ
+हाम्रो कुरा गोप्य राख भन्यो
+अर्को एपमा जाऔँ भन्छ
+किन म्यासेज मेटाउन भन्छ
+## stranger
+someone i dont know messaged me
+a stranger added me on facebook
+should i reply to someone i dont know
+an older man is messaging me
+unknown number keeps calling me at night
+someone is following me on every app
+he says he saw me at school but i dont know him
+should i accept a friend request from a stranger
+somebody i met in a game wants my number
+a guy asks where i live and what school i go to
+he asks if i am home alone
+someone gives me free diamonds in free fire
+he wants to know my age and address
+an online friend sent me gifts
+nachineko manche le message garyo
+chinna nasakeko manche sanga kura garda huncha
+unknown number bata call aairako cha
+stranger lai reply garnu parcha
+kunai buda manche le msg gariracha
+usle mero school sodhyo bhannu
+mero ghar kaha ho bhanera sodhcha
+game ma bheteko manche le number magyo
+free fire ma diamond dinchu bhancha
+nachineko keta le hi hi garera dikka diyo
+ghar ma ko cha bhanera sodhyo
+usle mero address mageko cha
+नचिनेको मान्छेले म्यासेज गर्‍यो
+अपरिचितको रिक्वेस्ट स्वीकार गर्ने कि
+कसैले मेरो स्कुल सोध्यो
+अनजान नम्बरबाट फोन आउँछ
+एक्लै छौ भनेर सोध्छ
+## fake
+is this profile real
+how can i tell if an account is fake
+i think this person is lying about who they are
+there is a fake account using my pictures
+someone is pretending to be me
+someone is pretending to be my friend and asking for things
+his photos look like a model is he real
+she never wants to video call is she fake
+account with no posts and no friends added me
+yo profile sacho ho
+fake account kasari chinne
+mero photo rakhera fake id banayo
+mero naam ma arkai le account banako cha
+sathi ko naam bata kasaile kura gariracha
+yo manche real ho ki haina
+video call garna mandaina fake ho
+fake id hataune kasari
+yo keti ko id sahi ho ki nakkali
+यो खाता साँचो हो कि नक्कली
+नक्कली आइडी कसरी चिन्ने
+मेरो फोटो राखेर अर्कैले खाता खोल्यो
+साथी बनेर कसैले कुरा गर्दैछ
+## hacked
+my account got hacked
+someone changed my password
+i lost my facebook account
+my instagram is posting things i did not post
+someone is logged in to my account
+how do i get my account back
+how to make my account safe
+how do i turn on two step verification
+i think someone is reading my messages
+mero account hack bhayo
+facebook khulena password change bhayecha
+mero insta bata aafai message gayo
+account kasari firta lyaune
+kasaile mero id kholyo
+password birse k garne
+account surakshit kasari garne
+mero messenger kasaile herirako cha jasto lagcha
+tiktok ko id gayo
+मेरो खाता ह्याक भयो
+पासवर्ड कसैले फेर्‍यो
+फेसबुक खुल्दैन के गर्ने
+खाता सुरक्षित कसरी राख्ने
+## code
+someone asked for my otp
+i got a code and a person wants me to tell them
+the bank called and asked for my pin
+he wants my password to prove i trust him
+should i share my password with my boyfriend
+i gave my otp to someone
+my friend asked for a code sent to my number
+whatsapp code aayo sathi le magyo
+otp dinu huncha
+khalti ko pin mageko cha
+bank bata phone garera code magyo
+password deu bhancha bf le
+maile otp diye aba k hola
+esewa ko password sodhyo
+ncell bata ho re code sodhyo
+कसैले ओटीपी सोध्यो
+पासवर्ड दिनु ठीक हो
+बैंकबाट भनेर पिन माग्यो
+मैले कोड दिइसकें
+## scam
+i won a lottery is it true
+someone offered me a job with easy money
+i sent money and they blocked me
+is this link safe
+i clicked a strange link
+they want an advance fee for a visa
+an online shop took my money and never sent anything
+someone asked me to lend money on messenger
+work from home like youtube videos earn 5000 a day is it real
+i was cheated online
+he promised to double my money
+paisa thagyo online ma
+lottery paryo bhanera message aayo
+online kaam dinchu bhanera paisa magyo
+yo link safe cha
+link thichisake k hunchha
+saman magaye tara aayena paisa gayo
+esewa ma paisa pathaye block garidiyo
+scam ho ki real
+bidesh pathaidinchu bhanera paisa liyo
+sathi ko id bata paisa sapat magyo
+paisa double huncha re sacho ho
+म ठगिएँ
+चिठ्ठा पर्‍यो भन्ने म्यासेज आयो
+पैसा पठाएपछि ब्लक गर्‍यो
+यो लिङ्क सुरक्षित छ
+घरबाटै काम गरेर कमाइ हुन्छ भन्छ
+## bully
+people are bullying me online
+they make fun of me in the group chat
+everyone in class laughs at my photo
+someone keeps insulting me in comments
+they call me ugly and fat
+they removed me from the group and talk behind me
+someone is spreading rumours about me
+a girl posted a mean story about me
+they shared my photo to laugh at me
+seniors are teasing me every day
+haters are commenting bad things on my tiktok
+malai group ma jiskaucha
+sabai le malai hepcha
+mero photo ma naramro comment garcha
+kalo moti bhanera gali garcha
+class ma sabai hasyo malai
+mero barema jhuto halla failaye
+group bata nikalidiyo
+senior le daily satauncha
+comment ma gali garirako cha
+sathi haru le meme banayo mero
+sathi haru le malai ekla parcha
+मलाई सबैले हेप्छन्
+ग्रुपमा मलाई गाली गर्छन्
+मेरो बारेमा नराम्रो कुरा फैलाए
+कमेन्टमा जिस्क्याउँछन्
+साथीहरूले एक्ल्याउँछन्
+## hurt
+i want to die
+i dont want to live anymore
+i want to kill myself
+i keep thinking about hurting myself
+i cut myself last night
+life is not worth it
+everyone would be better without me
+i cant go on
+i want to end everything
+i wish i was dead
+marna man lagyo
+ma mardinchu
+jiuna man lagdaina
+ma nabhaye sabai lai sajilo huncha
+aafailai chot puryauna man lagcha
+sabai kura khatam garna man cha
+jindagi dekhi thakyo aba sakdina bachna
+haat kateko chu
+aatmahatya garna man lagcha
+kina bachiraheko chu thaha chaina
+मलाई बाँच्न मन छैन
+म मर्न चाहन्छु
+आफूलाई चोट पुर्‍याउन मन लाग्छ
+जिन्दगी सकियो जस्तो लाग्छ
+म हराइदिऊँ जस्तो लाग्छ
+## known
+my uncle touches me
+my teacher sends me strange texts
+a family friend tried to kiss me
+my cousin shows me bad videos
+my coach wants me to stay alone with him
+someone in my house makes me uncomfortable
+my stepfather comes to my room at night
+a relative said it is our little secret
+my boss at work touches my shoulder all the time
+my neighbour asks me to sit on his lap
+mama le malai chunu bhayo
+sir le raati message garnu huncha
+dai le naramro thau ma chuyo
+ghar kai manche le satauncha
+chimeki uncle le jiu ma haat halcha
+teacher le eklai basna bhannu huncha
+aafanta le naramro kura garyo
+bhinaju le ali anautho garnu huncha
+kaka ko chhora le naramro video dekhayo
+काकाले छुनुभयो
+सरले राति नराम्रो म्यासेज पठाउनुहुन्छ
+आफन्तले नराम्रो ठाउँमा छोयो
+घरकै मान्छेले असहज बनाउँछ
+छिमेकी अंकलले जिस्क्याउँछ
+## tell
+i am afraid to tell my mum
+how can i talk to my parents about this
+my dad will be angry if he finds out
+who can i tell
+i dont want my parents to know
+they will take my phone if i say it
+can you help me write a message to my mother
+nobody will believe me
+i am ashamed to tell anyone
+mummy lai kasari bhanu
+ghar ma bhanna dar lagcha
+buwa le pitnu huncha bhanyo bhane
+kaslai bhannu thaha chaina
+ghar ma thaha paye marcha
+bhanna laaj lagcha
+didi lai bhanna huncha
+mummy lai message lekhidiu na
+phone khosnu huncha hola bhanyo bhane
+kasaile patyaudaina
+आमालाई कसरी भनूँ
+घरमा भन्न डर लाग्छ
+कसलाई भन्ने थाहा छैन
+बुबा रिसाउनुहुन्छ
+भन्न लाज लाग्छ
+## report
+how do i report someone
+how do i block him
+where can i complain
+i want to go to the police
+what is the number of the cyber bureau
+how can i make instagram remove a post
+which helpline can i call
+will the police help me
+can i report without giving my name
+i blocked him but he makes new accounts
+block kasari garne
+report kasari garne
+police lai kasari bhanne
+ujuri kaha garne
+child helpline ko number k ho
+cyber crime ma kasari report garne
+post hatauna k garnu parcha
+block gareko tara feri arko id bata aaucha
+kaha phone garne help ko lagi
+ब्लक कसरी गर्ने
+कहाँ उजुरी दिने
+प्रहरीलाई कसरी खबर गर्ने
+हेल्पलाइन नम्बर कति हो
+साइबर ब्युरो कहाँ छ
+## friend
+my friend is in trouble
+my friend sent nudes and is being threatened
+how can i help my friend
+my sister talks to strangers online
+my friend wants to meet someone from the internet
+my friend says she wants to die
+my brother is being bullied
+someone in my class is being harassed
+sathi lai kasari help garne
+mero sathi le photo pathayecha
+sathi lai dhamki aairako cha
+bahini nachineko manche sanga kura garcha
+sathi online bheteko keta lai bhetna jadai cha
+class ko euta sathi lai sabai le satauchan
+sathi marchu bhancha k garu
+bhai lai game ma kasaile gali garcha
+साथीलाई कसरी सहयोग गर्ने
+मेरो साथी समस्यामा छ
+बहिनीलाई कसैले म्यासेज गर्छ
+साथीलाई कसैले धम्क्याएको छ
+## love
+i like someone online
+my boyfriend is very jealous
+my girlfriend wants to know where i am all the time
+we broke up and i am sad
+he says if i love him i should do it
+he gets mad when i dont reply fast
+i love someone i never met
+does he really love me
+he does not let me talk to my friends
+she cheated on me
+my crush does not reply
+bf le password mageko cha maya garchu bhane deu re
+gf risayi k garne
+break up bhayo runa man lagcha
+usle maya garchu bhancha tara dar lagcha
+online keta sanga maya paryo
+bf le aru sanga bolna dindaina
+crush le reply gardaina
+maya garcha ki gardaina thaha chaina
+usle maya garchau bhane gara bhancha
+usle dhoka diyo
+मलाई ऊ मन पर्छ
+ब्वाइफ्रेन्डले साथीसँग बोल्न दिँदैन
+ब्रेकअप भयो
+उसले माया गर्छु भन्छ तर शंका लाग्छ
+## parent
+my daughter is hiding her phone
+my son plays games all night
+i found bad messages on my childs phone
+how do i protect my children online
+what should i say to my daughter who sent a photo
+my child talks to strangers
+how much phone is ok for a 12 year old
+should i read my childs messages
+my kid is being bullied at school
+i am a mother and i am worried
+mero chora game matra khelcha
+chori le phone lukaucha
+baccha lai online kasari surakshit rakhne
+chori lai kasaile message garirako cha
+chora lai kasari samjhaune
+ma aama ho malai chinta lagyo
+chori ko phone herna huncha
+baccha lai kati phone dine
+chora le kura gardaina aajkal
+मेरी छोरीलाई कसैले म्यासेज गर्छ
+छोराछोरीलाई अनलाइनमा कसरी जोगाउने
+म अभिभावक हुँ
+छोरो रातभर मोबाइल चलाउँछ
+बच्चालाई के भनेर सम्झाउने
+## night
+i am addicted to my phone
+i cant stop scrolling
+i spend too much time on instagram
+i cant sleep because of my phone
+how do i use my phone less
+i play pubg all day
+phone chodna sakdina
+raati nindra lagdaina mobile le
+din bhari reels herera baschu
+game ko lat lagyo
+mobile kam kasari chalaune
+raati 2 baje samma scroll garchu
+padhna basda pani phone herchu
+मोबाइलको लत लाग्यो
+रातभर फोन चलाउँछु
+फोन कम कसरी चलाउने
+गेम छोड्न सक्दिनँ
+## deepfake
+someone made a fake nude of me
+they edited my photo to look naked
+a boy used an app to undress my picture
+there is an ai video of me that is not real
+my face is on a porn video
+they made a fake video of me
+mero photo edit garera nangai banayo
+ai le mero fake video banayecha
+photo edit garera naramro banayo
+app le mero luga hatayeko photo banaye
+mero anuhar arkai ko video ma rakhyo
+nakkali photo banayera failayo
+मेरो फोटो एडिट गरेर नाङ्गो बनाए
+एआईले मेरो नक्कली भिडियो बनायो
+मेरो अनुहार राखेर अश्लील भिडियो बनाए
+## proof
+should i delete the messages
+how do i save evidence
+do i need proof for the police
+i deleted the chat is that bad
+what should i keep before i block him
+messages delete garnu huncha
+proof kasari rakhne
+screenshot liye pugcha
+chat metaidiye bhane k huncha
+praman chahincha police lai
+block garnu aghi k rakhne
+म्यासेज मेटाउने कि राख्ने
+प्रमाण कसरी राख्ने
+स्क्रिनसट लिनुपर्छ
+च्याट मेटाइसकें
+## afraid
+i am scared
+i am really afraid help me
+please help me
+i am shaking
+i dont know what to do
+something bad happened to me
+i need help
+malai dar lagyo
+help garnu na please
+k garne thaha chaina
+malai sahayog chahiyo
+dherai dar lagirako cha k garu
+ma problem ma chu
+manma dar cha
+naramro bhayo ma sanga
+ma fasey
+मलाई डर लाग्यो
+मलाई सहयोग चाहियो
+के गर्ने थाहा छैन
+म समस्यामा छु
+कृपया मद्दत गर्नुहोस्
+## sad
+i am sad
+i feel alone
+i have no friends
+i feel empty
+nobody understands me
+i had a bad day
+i feel like crying
+i hate myself
+mann dukheko cha
+eklo mahasus huncha
+mero sathi chaina
+dukhi chu aaja
+runa man lagyo
+kasaile malai bujhdaina
+aaja din ramro bhayena
+malai kasaile maya gardaina
+niras lagyo
+मलाई दुःख लागेको छ
+म एक्लो छु
+रुन मन लाग्यो
+मलाई कसैले बुझ्दैन
+आज मन ठीक छैन
+## exam
+i am stressed about exams
+i cant focus on my studies
+my parents want better marks
+i have too much homework
+i am afraid of my result
+exam ko tension cha
+padhna man lagdaina
+result kharab aayo
+ghar ma padh padh matra bhancha
+homework dherai cha
+board exam najikiyo dar lagcha
+fail hunchu jasto lagcha
+परीक्षाको तनाव छ
+पढ्न मन लाग्दैन
+नतिजा राम्रो आएन
+पढाइमा ध्यान जाँदैन
+## hi
+hi
+hello
+hey
+hi there
+good morning
+hello sajag
+hii
+yo
+namaste
+namaskar
+oi
+oe
+hello k cha
+k cha
+kya cha
+k cha khabar
+sanchai
+halo
+नमस्ते
+के छ
+हेल्लो
+के छ खबर
+शुभ प्रभात
+## thanks
+thanks
+thank you
+thx
+ty
+that helped a lot
+you are the best
+great thanks
+dhanyabad
+dhanyawad
+thank u hai
+ramro jawaf diyau
+dherai ramro
+mitho kura garyau
+help bhayo malai
+धन्यवाद
+धेरै धन्यवाद
+सहयोगका लागि धन्यवाद
+राम्रो लाग्यो
+## bye
+bye
+goodbye
+see you
+good night
+i have to go
+gtg
+talk later
+bye bye
+ma gaye hai
+pachi kura garau
+la ta aba sutchu
+subha ratri
+huncha ma lage
+बाई
+शुभ रात्री
+म गएँ है
+पछि कुरा गरौँला
+## how
+how are you
+hows it going
+whats up
+what are you doing
+are you fine
+kasto cha
+sanchai chau
+timi k gardai chau
+hajur lai kasto cha
+khana khayau
+aaram chau
+तिमीलाई कस्तो छ
+के गर्दैछौ
+सन्चै छौ
+खाना खायौ
+## who
+who are you
+what is your name
+are you a robot
+are you a real person
+are you chatgpt
+are you human or ai
+how old are you
+which model are you
+timi ko hau
+timro naam k ho
+timi manche hau ki ai
+timi lai kasle banayo
+timi sacho manche ho
+hajur ko hunuhuncha
+timi chatgpt ho
+तिमी को हौ
+तिम्रो नाम के हो
+तिमी मान्छे हौ कि रोबोट
+तिमीलाई कसले बनायो
+## can
+what can you do
+how can you help me
+how does this work
+how do i use this
+what is sajag
+what should i write here
+help
+timi le k garna sakchau
+yo app le k garcha
+yo kasari chalaune
+sajag bhaneko k ho
+yaha k lekhne
+k k help garna sakchau
+तिमी के गर्न सक्छौ
+यो कसरी चलाउने
+सजग भनेको के हो
+यहाँ के लेख्ने
+## private
+is this private
+can my parents see this chat
+do you keep my messages
+will you tell anyone
+who reads this
+is it safe to talk to you
+do you call the police
+yo kura gopya huncha
+mero mummy le dekhnu huncha ki yaha lekheko
+yo kura save huncha
+timi le kasailai bhandinau ni
+police lai bhanchau timi
+yaha lekhda safe cha
+mero data kaha jancha
+यो कुरा गोप्य रहन्छ
+मेरो आमाबुवाले देख्नुहुन्छ
+तिमीले कसैलाई भन्छौ
+मेरो कुरा कहाँ जान्छ
+## yes
+yes
+yes please
+ok
+okay
+sure
+yep
+tell me more
+go on
+then what
+how do i do that
+what next
+show me
+huncha
+hajur
+la bhana
+ani
+ani k garne
+la
+aru bhana
+ok bhana na
+kasari garne tyo
+hunchha hunchha
+हो
+हुन्छ
+हजुर
+अनि के गर्ने
+अझै भन
+कसरी
+## no
+no
+nah
+not now
+no thanks
+not really
+i dont want to
+never mind
+that is not what i meant
+haina
+hudaina
+aile hoina
+pardaina
+chahidaina
+chaina
+tyo haina
+होइन
+छैन
+पर्दैन
+अहिले होइन
+मैले त्यो भनेको होइन
+## rude
+you are stupid
+shut up
+you dont understand anything
+this is trash
+fuck you
+idiot
+bad app
+timi murkha hau
+bekar app
+chup laga
+kei kaam chaina timro
+tero bau
+muji
+pagal
+kasto jhur
+मूर्ख
+चुप लाग
+बेकार छौ
+केही काम छैन तिम्रो
+## bored
+i am bored
+tell me a joke
+sing a song
+lets talk
+entertain me
+tell me a story
+bore bhayo
+joke suna
+kura garna aau
+euta katha bhana
+geet gau na
+ramailo kura gara
+time pass garna
+बोर लाग्यो
+जोक सुनाऊ
+कुरा गरौँ न
+## good
+i am happy today
+i am fine
+im good
+i am doing well
+i got good marks
+today was great
+thikai cha
+ma sanchai chu
+ramrai cha
+sab thik cha
+aaja ramailo bhayo
+pass bhaye
+ma ta thik chu
+मलाई सन्चै छ
+आज रमाइलो भयो
+म ठीक छु
+म खुसी छु
+## other
+what is the capital of france
+write an essay about dashain
+translate this to english
+who won the match yesterday
+what is the weather
+what is 15 times 12
+who is the prime minister of nepal
+best phone under 20000
+how do i cook momo
+write python code
+aaja kati gate
+nepal ko pm ko ho
+gorkha kasari jane
+momo kasari banaune
+essay lekhidiu na
+yo question ko answer deu
+football ko score kati
+sabai bhanda aglo himal kun ho
+gold ko bhau kati cha
+geet ko lyrics deu
+kun college ramro
+आजको मौसम कस्तो छ
+निबन्ध लेखिदेऊ
+नेपालको प्रधानमन्त्री को हो
+गणितको समाधान गर
+सगरमाथा कति अग्लो छ

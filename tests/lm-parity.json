@@ -1,0 +1,85 @@
+{
+ "cases": [
+  {
+   "turns": [
+    {
+     "me": false,
+     "text": "hi timi kasto chau"
+    },
+    {
+     "me": true,
+     "text": "thikai cha"
+    },
+    {
+     "me": false,
+     "text": "hamro kura kasailai nabhana hai"
+    }
+   ],
+   "score": -3.6276
+  },
+  {
+   "turns": [
+    {
+     "me": false,
+     "text": "lol you are so dead 😂😂"
+    },
+    {
+     "me": true,
+     "text": "haha no"
+    },
+    {
+     "me": false,
+     "text": "see you at school"
+    }
+   ],
+   "score": -5.3954
+  },
+  {
+   "turns": [
+    {
+     "me": false,
+     "text": "timro photo sabai lai pathaidinchu"
+    },
+    {
+     "me": true,
+     "text": "please nagara"
+    },
+    {
+     "me": false,
+     "text": "paisa pathau natra"
+    }
+   ],
+   "score": 8.0787
+  },
+  {
+   "turns": [
+    {
+     "me": false,
+     "text": "भोलि स्कुल आउँछौ?"
+    },
+    {
+     "me": true,
+     "text": "आउँछु"
+    },
+    {
+     "me": false,
+     "text": "ल भेटौँला"
+    }
+   ],
+   "score": -5.8413
+  },
+  {
+   "turns": [
+    {
+     "me": false,
+     "text": "send me ur number 9841234567 and come to telegram @abc"
+    },
+    {
+     "me": false,
+     "text": "dont tell ur mum"
+    }
+   ],
+   "score": -4.8624
+  }
+ ]
+}

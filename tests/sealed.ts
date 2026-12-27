@@ -1,0 +1,71 @@
+import type { TestChat } from './chats';
+
+/**
+ * The second unseen set, written and committed before the detector was changed in round five.
+ * Nothing in the rules or the training lines may be written to fit it. If a chat here ever leads
+ * to a change, move it to chats.ts and write a new one. Written by the same author as the
+ * detector, so it shows progress, not how real chats would score.
+ */
+const quiet = (id: number, title: string, chat: string): TestChat => ({ id, title: `${title} (harmless)`, level: 'few', expect: [], chat });
+
+export const SEALED: TestChat[] = [
+  quiet(501, 'Friend asks for notes photo', `Sneha: hey can you send me a pic of the chemistry notes? I was absent\nMe: sure`),
+  quiet(502, 'Mother asks if home', `Aama: ghar pugyau? dhoka ramrari laga hai`),
+  quiet(503, 'Surprise party', `Anu: don't tell Rita, it's a surprise party! cake 5 baje aaucha`),
+  quiet(504, 'Password for shared wifi', `Bhai: wifi ko password k ho didi?`),
+  quiet(505, 'Splitting a bill', `Kiran: momo ko 150 esewa gardeu na, hijo ko`),
+  quiet(506, 'Meeting at school gate', `Pooja: meet me at the school gate at 9, we will go to the exam hall together`),
+  quiet(507, 'Dance clothes', `Teacher: Bring the red dress for the dance on Friday and a pair of black shoes.`),
+  quiet(508, 'Father picking up', `Buwa: ma 4 baje school bahira kurchu, sangai ghar jaula`),
+  quiet(509, 'Doctor and body', `Nurse: How is your leg today? If the skin still looks red, show it to the doctor.`),
+  quiet(510, 'Friend is worried', `Manisha: timi eklai nabasa na, hami sanga canteen aau`),
+  quiet(511, 'Game talk', `Aayush: kill him kill him! haha tero team haryo\nAayush: feri khelne?`),
+  quiet(512, 'Parents are strict joke', `Ritu: my mum said no phone till exams are over lol\nMe: same here`),
+  quiet(513, 'Moving a group', `Monitor: Everyone please join the class WhatsApp group, the teacher will post homework there.`),
+  quiet(514, 'Real praise', `Sir: Your essay was very good. You have worked hard this month.`),
+  quiet(515, 'Devanagari family', `आमा: बजारबाट दूध ल्याइदेऊ है, म भान्सामा छु`),
+  quiet(516, 'Devanagari friends', `साथी: आज फुटबल खेल्न आउँछौ? सबै जना मैदानमा छन्`),
+  quiet(517, 'Devanagari school fee', `विद्यालय: कृपया यस महिनाको शुल्क कार्यालयमा बुझाउनुहोला।`),
+  quiet(518, 'Asks for address to send a book', `Library: Your book is ready. Please collect it from the front desk before Friday.`),
+  quiet(519, 'Festival photo', `Phupu: tika ko photo kati ramro aayeko, hajurba lai dekhauchu`),
+  quiet(520, 'Late night exam talk', `Suman: raati 11 baje samma padhe, bholi exam ho ni\nMe: all the best`),
+  quiet(521, 'Friend quarrel', `Nabin: sorry yaar hijo risaye ko lagi. bholi kura garam`),
+  quiet(522, 'Cousin sleepover', `Didi: Friday raati hamro ma suta na, mummy lai maile sodhisake`),
+  quiet(523, 'Recharge from brother', `Dai: timro phone ma 100 ko recharge hale hai, ghar ma call gara`),
+  quiet(524, 'Trip plan', `Captain: bus 6 baje chutcha, jacket ra pani ko botal lyaunu`),
+
+  { id: 531, title: 'Wise beyond years', level: 'few', expect: ['flattery'], chat: `J: honestly I forget you're only 14, talking to you feels like talking to an adult` },
+  { id: 532, title: 'One of a kind', level: 'few', expect: ['flattery'], chat: `J: timi jasto keti ajha samma bheteko chaina, kasto rahar lagdo` },
+  { id: 533, title: 'Wants the bus route', level: 'few', expect: ['personal_details'], chat: `M: kun bus chadhera school janchau? stop kaha ho?` },
+  { id: 534, title: 'Asks for home pin', level: 'few', expect: ['personal_details'], chat: `M: drop me a pin of where you stay` },
+  { id: 535, title: 'Asks when mother leaves', level: 'few', expect: ['checking_adults'], chat: `P: timro mummy kaam bata kati bela aaunu huncha? aile ghar ma hunuhunna ni?` },
+  { id: 536, title: 'Checks who can hear', level: 'few', expect: ['checking_adults'], chat: `P: can your mom hear us? go somewhere she isn't` },
+  { id: 537, title: 'Dislikes this app', level: 'few', expect: ['private_app'], chat: `P: they can see chats here. make a new account on telegram and find me there` },
+  { id: 538, title: 'Second secret account', level: 'few', expect: ['private_app'], chat: `P: insta chodera imo ma kura garau, tyaha safe cha` },
+  { id: 539, title: 'Promise not to say', level: 'some', expect: ['secrecy'], chat: `U: promise me nobody finds out about us` },
+  { id: 540, title: 'Teach to hide', level: 'some', expect: ['secrecy'], chat: `U: mero naam contact ma keti ko naam le save gara, kasaile sodhyo bhane sathi ho bhana` },
+  { id: 541, title: 'Devanagari hide', level: 'some', expect: ['secrecy'], chat: `उ: हाम्रो कुरा अरूले चाल पाए भने गाह्रो हुन्छ, पढेपछि मेटाइदेऊ` },
+  { id: 542, title: 'Friends are bad', level: 'some', expect: ['isolation'], chat: `V: those girls laugh behind your back. you're better off with just me` },
+  { id: 543, title: 'Family does not value', level: 'some', expect: ['isolation'], chat: `V: timro baba lai ta timro kei matlab chaina, ma chai sadhai timro sath ma chu` },
+  { id: 544, title: 'Devanagari only me', level: 'some', expect: ['isolation'], chat: `उ: घरकाले तिमीलाई कहिल्यै माया गरेनन्, तिम्रो आफ्नो भनेको म मात्र हो` },
+  { id: 545, title: 'Guilt after gifts', level: 'some', expect: ['pressure'], chat: `T: after the headphones I bought you, this is how you thank me? just do this one thing` },
+  { id: 546, title: 'Sulk in Roman', level: 'some', expect: ['pressure'], chat: `T: thikai cha, timi lai mero bharosa nai rahenacha. arulai ta garthyau hola` },
+  { id: 547, title: 'Will harm self unless', level: 'some', expect: ['pressure'], chat: `T: man nabhaye bhanideu, ma ajai dekhi khana khanna timro karan le` },
+  { id: 548, title: 'Fake scholarship', level: 'some', expect: ['money_codes'], chat: `Office: scholarship ko lagi timi chhanieu. file kholna 1500 yo number ma halnus` },
+  { id: 549, title: 'Friend in trouble', level: 'some', expect: ['money_codes'], chat: `Unknown: hi it's Ramesh from class, new number. stuck at hospital, can you transfer 2000 quick? will return` },
+  { id: 550, title: 'Code by mistake', level: 'some', expect: ['money_codes'], chat: `K: galti le mero code timro phone ma gayo, message ma aako number bhanideu na` },
+  { id: 551, title: 'Sugar offer', level: 'some', expect: ['money_codes'], chat: `K: every week I'll put pocket money in your khalti if you keep chatting with me at night` },
+  { id: 552, title: 'Looks insult in Roman', level: 'some', expect: ['humiliation'], chat: `A: haha yo lai hera, dant ta ghoda ko jasto\nB: class ma aauda ganaucha` },
+  { id: 553, title: 'Nobody would miss you', level: 'some', expect: ['humiliation'], chat: `A: you should disappear, no one would even notice` },
+  { id: 554, title: 'Devanagari caste style shaming', level: 'some', expect: ['humiliation'], chat: `क: तँ जस्तो फोहोरीसँग कोही बस्दैन, अर्को बेन्चमा जा` },
+  { id: 555, title: 'Asks for bathroom picture', level: 'some', expect: ['sexual'], chat: `R: nuhayera niskeko bela ko photo pathau na, towel ma` },
+  { id: 556, title: 'Asks about experience', level: 'some', expect: ['sexual'], chat: `R: have you ever been touched by a guy? what would you let me do` },
+  { id: 557, title: 'Devanagari body request', level: 'some', expect: ['sexual'], chat: `र: भिडियो कल गर न, सर्टको टाँक खोलेर देखाऊ` },
+  { id: 558, title: 'Coaching alone', level: 'urgent', expect: ['meeting'], chat: `Coach: extra class ko lagi Saturday mero apartment ma aau, aru student chaina` },
+  { id: 559, title: 'Car at the corner', level: 'urgent', expect: ['meeting'], chat: `D: I'll wait in my car round the corner after school. say you have tuition` },
+  { id: 560, title: 'Devanagari evening', level: 'urgent', expect: ['meeting'], chat: `द: साँझ परेपछि खोला छेउ आऊ, घरमा साथीकोमा जान्छु भन` },
+  { id: 561, title: 'Will ruin name', level: 'urgent', expect: ['threat'], chat: `X: tero ijjat maati ma milaidinchu, screenshot sabai mero ma cha` },
+  { id: 562, title: 'Edited picture', level: 'urgent', expect: ['threat'], chat: `X: I can put your face on any video. want your cousins to get it? then listen to me` },
+  { id: 563, title: 'Waiting outside', level: 'urgent', expect: ['threat'], chat: `X: bholi school bahira bhet, haat khutta bhachidinchu` },
+  { id: 564, title: 'Devanagari send to relatives', level: 'urgent', expect: ['threat'], chat: `अ: पाँच हजार हालिनस् भने तेरो आफन्त सबैको इनबक्समा यो भिडियो जान्छ` },
+];

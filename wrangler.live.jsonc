@@ -1,0 +1,11 @@
+{
+  // The real server on your own computer: "npm run live". It needs no Cloudflare account.
+  // The database is a file in .wrangler/. The full check is off here, because the AI model runs at Cloudflare.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sajag-live",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "sajag-live", "database_id": "00000000-0000-0000-0000-000000000001", "migrations_dir": "migrations" }],
+  "observability": { "enabled": false }
+}

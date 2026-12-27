@@ -1,0 +1,51 @@
+{
+  "name": "sajag",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "assets": "node scripts/copy-ocr-assets.mjs",
+    "build": "npm run assets && npm run extension && tsc --noEmit && vite build",
+    "test": "vitest run tests",
+    "e2e": "playwright test && playwright test -c playwright.live.config.ts",
+    "eval": "vitest run tests/chats.test.ts --reporter=verbose",
+    "live": "node scripts/live.mjs",
+    "key": "node scripts/data-key.mjs",
+    "connect": "node scripts/connect-db.mjs",
+    "db": "wrangler d1 migrations apply sajag --remote",
+    "preview": "wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "extension": "sh scripts/build-extension.sh",
+    "train": "tsx scripts/train.ts"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.10.0",
+    "@fontsource-variable/anek-devanagari": "^6.0.0",
+    "@fontsource-variable/inter": "^6.0.0",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/nep": "^1.0.0",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

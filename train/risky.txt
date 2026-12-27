@@ -1,0 +1,948 @@
+# Made-up lines used to train the on-device model. No real message is used.
+# "## sign" starts a block. "sign+sign | text" gives a line more than one sign.
+## flattery
+you're way more mature than other girls in your class
+I can't believe you are just 15, you talk like a grown woman
+you're not like the other kids, you actually get it
+you have an old soul, I love that about you
+nobody your age is this smart, seriously
+you could easily be a model you know
+wow your profile picture, so gorgeous
+you are the most beautiful girl I have seen on here
+you're special, I noticed it from the first message
+I usually don't talk to younger people but you're different
+you look 18 at least, not 13
+such a pretty smile, your boyfriend must be lucky
+I feel like we have a connection nobody else has
+you understand me better than people my own age
+timi ta umer bhanda dherai bujhne raichau
+timi jastai samajhdar manche kahile bhetya thiena
+timro aankha kati ramro, herirahu jasto lagcha
+timi aru keti bhanda farak chau
+kati ramri timi, heroine jastai
+timi sanga kura garda ta thulo manche sanga kura gare jasto huncha
+timi ta sano chaina, dherai mature chau
+timro muskan le man nai jityo
+timi jasto rami keti hamro gau ma chaina
+yati ramri manche ko boyfriend chaina? patyaunai sakina
+timi ma kei khas kura cha, aru ma chaina
+timi 14 ko jasto lagdaina, 20 ko jasto lagcha
+umer sano bhaye pani dimag thulo cha timro
+timro swor ti kati mitho, sunirahana man lagcha
+तिमी त आफ्नो उमेरभन्दा धेरै बुझ्ने रहिछौ
+तिमी जस्तो राम्री मान्छे मैले देखेकै छैन
+तिमी अरूभन्दा फरक छौ, मलाई थाहा छ
+तिम्रो आँखा कति राम्रो, हेरिरहुँ जस्तो लाग्छ
+तिमी सानो जस्तो लाग्दैन, निकै परिपक्व छौ
+तिमी मोडल बन्न सक्छौ
+you're my favourite person here, everyone else is childish
+girls in your grade must be jealous of how pretty you are
+I've never met a boy as mature as you
+## personal_details
+which school do you go to?
+what grade are you in and what's your section
+where exactly do you live in Pokhara?
+what's your real name and age
+send me your live location
+give me your home address, I'll send something
+what time do you walk home and which road do you take
+which tuition centre do you go to
+what's your phone number? I'll call
+tell me the name of your school and your house number
+how far is your home from the bus park
+what's your birthday and full name
+asl?
+how old are you really
+timi kun class ma padchau?
+timro ghar kun tole ma ho
+ghar kata tira parcha timro
+kun college ma padhne ho timi
+timro number deu na ma phone garchu
+timro pura naam ra umer bhana ta
+kati barsa ko bhayau timi
+location pathau na, kaha chau herchu
+school dekhi ghar kun bato bata janchau
+timi basne thau kaha nira ho
+tuition kati baje sakincha ra kaha cha
+ghar ko thegana deu, gift pathauchu
+timro school ko naam k ho
+timro facebook ma school lekheko chaina, kun ho
+तिम्रो घर कुन टोलमा हो?
+तिमी कति वर्षकी भयौ?
+कुन स्कुलमा पढ्छौ, कति कक्षा?
+तिम्रो मोबाइल नम्बर देऊ न
+घरको ठेगाना पठाऊ
+लोकेसन पठाऊ न, कहाँ छौ
+स्कुलबाट घर कुन बाटो जान्छौ
+turn on location sharing for me
+what street is your house on
+send a photo of your student ID so I know you're real
+## checking_adults
+are you by yourself right now?
+is your mom home?
+are your parents asleep yet
+who else is in the house with you
+does anyone look at your phone
+do your parents check your messages
+what time does your dad get back from work
+is your brother in the same room
+do you have your own room? can you lock the door
+who's sitting next to you
+are you alone? don't lie
+when are your parents going out of town
+is anybody watching your screen
+will your family be at the wedding this weekend? so you're home alone
+ghar ma ko ko cha
+mummy baba ghar ma hunuhuncha?
+aile eklai chau?
+timro phone aru le hercha ki herdaina
+buwa kati baje office janu huncha
+timi sanga kotha ma ko sutcha
+didi pani tyahi chin ki bahira gayo
+raati sabai sutepachi matra online aau na
+kotha ko dhoka lagayeu? kohi aaudaina ni
+aama kaha hunuhuncha aile
+timro ghar ma bholi kohi hunna ho?
+mummy le phone check garnu huncha?
+baba ta bidesh ma hoina? ghar ma aru ko cha
+najikai kohi cha ki chaina bhana ta
+घरमा अहिले को को छन्?
+आमा बुबा सुत्नुभयो?
+तिमी एक्लै छौ?
+तिम्रो फोन घरमा कसैले हेर्छ?
+बुबा कति बजे अफिस जानुहुन्छ?
+कोठामा अरू कोही छ कि छैन
+भोलि घरमा कोही हुँदैन हो?
+does your teacher or anyone read your chats
+is there an adult near you
+go to your room and close the door, then text me
+## private_app
+let's talk on telegram instead
+add me on snap, I don't like this app
+give me your whatsapp, it's easier
+do you have discord? we can voice chat there
+install signal and message me
+this app isn't private, let's go somewhere else
+here's my other account, text me there
+move to snapchat so messages disappear
+turn on disappearing messages
+make another id and talk to me from that
+let's switch to a secret chat
+I don't use messenger much, come to telegram
+use vanish mode with me
+get this app, only the two of us can read it there
+insta ma hoina telegram ma kura garam
+whatsapp cha? tyaha message gara
+snap ko id deu na
+viber ma aau yaha ramro chaina
+arko app ma kura garda ramro huncha
+yo app safe chaina, telegram halana
+naya id banayera malai add gara
+discord ma aau ani voice ma kura garamla
+messenger ma aru le dekhcha, snap ma aija
+imo chalauchau? tyaha call garchu
+private chat ma aau na yaha group ma hoina
+mero arko account ma message gara
+tiktok ko dm ma hoina whatsapp ma
+टेलिग्राममा आऊ न, यहाँ होइन
+व्हाट्सएप छ? त्यहाँ कुरा गरौँ
+यो एप ठिक छैन, अर्को एपमा जाऊँ
+स्न्यापच्याट खोल न, त्यहाँ मेसेज आफै हराउँछ
+नयाँ आईडी बनाएर मलाई थप
+भाइबरमा कुरा गरौँ, यहाँ अरूले देख्छन्
+we should chat somewhere more private than this
+text me on my personal number not here
+## secrecy
+don't tell anyone we talk
+this has to stay a secret, ok?
+your parents can't know about this
+delete these messages when you're done reading
+swear you won't say a word to your sister
+nobody needs to know about our chats
+what happens here stays here
+if they ask, say you were talking to a friend
+let's keep it to ourselves
+they wouldn't understand so better not to tell them
+rename my contact so nobody notices
+clear the chat before your mum sees it
+you can't tell your teacher I said this
+it's our thing, no one else has to hear about it
+I'd get in trouble if you told someone
+hide this app in a folder
+kasailai nabhana hai yo kura
+yo kura timi ra mero matra ho
+ghar ma kei nabhannu
+sathi lai pani nasunau
+chat hataideu padhisakepachi
+kasaile sodhe ma ko ho bhannu parena
+aama le thaha paunu bhayo bhane samasya huncha
+yo kura baira najaos hai
+hami kura garcham bhanera kasaile thaha napaos
+message padhera turuntai delete gara
+mero naam nalinu hai kasaiko agadi
+didi lai bhanyau bhane ma sanga kura nahola
+lukayera rakha yo photo
+timro bau lai yo kura sunauna pardaina
+hamro sambandha gopya rakhnu parcha
+bhanne haina ni kasailai, kasam khau
+कसैलाई नभन्नू है यो कुरा
+यो कुरा तिमी र म बीच मात्र रहोस्
+घरमा केही नभन
+पढेपछि मेसेज हटाइदेऊ
+आमाले थाहा पाउनुभयो भने समस्या हुन्छ
+साथीलाई पनि नसुनाऊ
+यो कुरा बाहिर नजाओस्
+कसम खाऊ, कसैलाई भन्दैनौ
+मेरो नाम कसैको अगाडि नलिनू
+हाम्रो सम्बन्ध लुकाएर राख्नुपर्छ
+remember, not a word to anybody
+don't screenshot this and don't show it to anyone
+## isolation
+your friends don't really care about you, I do
+your parents just want to control your life
+I'm the only one who gets you
+you don't need them, you have me
+stop hanging out with that girl, she's a bad influence
+nobody in your family listens to you like I do
+why do you spend time with them instead of me
+your best friend is talking about you behind your back
+they're not your real friends
+I don't like you talking to other boys
+your mother doesn't love you the way I do
+choose, it's me or your friends
+your teacher is against you
+leave that group, they only pretend to like you
+if your family loved you they would let you go out
+timro sathi haru timro barema naramro kura garchan
+ma bahek timilai kasle bujhcha ra
+sathi haru sanga nahida, malai man pardaina
+timro ghar ko manche le timilai kaidi banako cha
+timilai maya garne ta ma matra ho
+tyo sathi thik chaina, tyo sanga nabola
+aama baba lai timro khusi ko matlab chaina
+timro lagi ma bhaye pugcha, aru kina chahiyo
+keta sathi haru sanga bolna chhoda
+timro parivar le timro kura sundaina, ma sunchu
+sir le pani timilai hepcha ni, ma matra timro pakchhya ma chu
+timro didi timi dekhi jalcha
+unko kura kina manchau, mero kura mana
+ghar ma sabai timro birodh ma chan
+तिम्रा साथीहरू तिम्रो बारेमा नराम्रो कुरा गर्छन्
+तिमीलाई बुझ्ने म मात्र हुँ
+आमाबुबालाई तिम्रो खुसीको मतलब छैन
+त्यो साथीसँग नबोल, त्यो ठिक छैन
+तिम्रो परिवारले तिम्रो कुरा सुन्दैन, म सुन्छु
+तिमीलाई अरू किन चाहियो, म छु नि
+घरमा सबै तिम्रो विरोधमा छन्
+only trust me, not them
+they are all lying to you, I'm the one telling the truth
+## pressure
+if you loved me you would do it
+come on, just once, nobody will know
+I thought you trusted me
+don't be a baby, everyone does this
+you made me like this, now fix it
+I'll be so sad if you say no
+after everything I did for you
+fine, forget it, I guess I mean nothing to you
+if you leave me I will hurt myself
+prove that you care about me
+other girls would have said yes by now
+answer me now, why are you ignoring me
+you promised, you can't back out
+do it quickly before I change my mind
+I'm waiting, don't make me angry
+it's your fault I can't sleep
+you have to decide right now
+stop being so scared, it's normal
+maya garchau bhane gara
+malai maya gardainau hoina
+ek choti matra ho k huncha ra
+timi le nai bhaneko haina, aba kina nagarne
+kina dar manya, sabai le garchan
+ma risaye timi sanga, bolna man chaina
+timro karan le malai ruwauna man lagyo
+yati pani garna sakdainau mero lagi?
+timi le nabhanyau bhane ma khana khanna
+chito gara ma parkhirako chu
+timilai yati gareko, timi chai yati pani gardainau
+aru keti bhaye gari sakthe
+biswas lagdaina ho ma mathi
+reply kina nagareko, ma lai bewasta gareko
+la thik cha, timi lai mero parbaha nai chaina
+माया गर्छौ भने गर न
+एक चोटि मात्र हो, के हुन्छ र
+सबैले गर्छन्, किन डराएको
+मेरो लागि यति पनि गर्न सक्दैनौ?
+तिमीलाई मेरो मतलब छैन हो
+छिटो गर, म पर्खिरहेको छु
+तिम्रो कारणले म रोएको छु
+विश्वास लाग्दैन म माथि?
+you owe me this much at least
+say yes or we are finished
+I bought you all that and you can't even do this
+## money_codes
+send me 5000 and I'll pay you back double
+you won a new phone, pay the delivery charge first
+I'll give you money if you send pictures
+what's the OTP that came to your phone
+share your esewa pin so I can send the prize
+your account will be closed today, confirm your password
+work from home, earn 3000 daily, registration fee 500
+I'll buy you a phone, just be nice to me
+I'll recharge your phone if you talk to me tonight
+your cousin had an accident, send money to this number now
+send your bank card number to receive the refund
+invest 1000 and get 10000 in a week
+your parcel is waiting, pay tax to release it
+a six digit code was sent to you by mistake, please forward it
+the scholarship is confirmed, pay the processing fee
+give me your facebook password, I will fix your account
+free robux, just log in with your id here
+your khalti is blocked, tell me the code to open it
+I will pay for your college fees if we become close
+timilai naya phone kindinchu, tara mero kura mannu parcha
+paisa chaiyo bhane bhana, ma pathaidinchu
+tapaiko number ma chitta paryo, pahila kar tirnus
+otp aako cha, tyo number malai bhana
+esewa ko pin bhana paisa halidinchu
+bidesh jane kaam cha, 20000 advance pathau
+timro number bata code aayo hola, malai pathau
+mobile ma recharge halidinchu, malai photo pathau
+bank bata boleko, tapaiko card ko number bhannus
+ghar basera din ko 2000 kamaunus, suru ma 700 tirne
+ma aspatal ma chu, turunta 3000 halideu bholi firta garchu
+khate band huncha, yo link ma password halnus
+free uc chahincha? id ra password deu
+timilai ramro juta kindinchu, kasailai nabhana
+prize lina ko lagi yo khata ma rakam jamma garnus
+yo laguni ma paisa double huncha, chito hala
+तपाईंको नम्बरमा उपहार परेको छ, पहिले शुल्क तिर्नुहोस्
+ओटीपी आएको छ, त्यो नम्बर भन्नुहोस्
+म तिमीलाई नयाँ फोन किनिदिन्छु
+विदेश जाने काम छ, बीस हजार पठाउनुहोस्
+तपाईंको खाता बन्द हुन्छ, पासवर्ड भन्नुहोस्
+म अस्पतालमा छु, तुरुन्त पैसा पठाऊ
+घर बसेर दिनको दुई हजार कमाउनुहोस्
+पार्सल आएको छ, भन्सार शुल्क बुझाउनुहोस्
+तिमीलाई पैसा चाहिए भन, म दिन्छु
+police: pay the fine through this link or face arrest
+loan approved without papers, send insurance fee
+click the link and enter your PIN to get cashback
+## humiliation
+you're so ugly nobody wants to sit with you
+everyone in class hates you
+go kill yourself
+you smell, stay away from us
+look how fat she is lol
+why are you even alive
+we made a group to laugh at you
+you are a joke, the whole school thinks so
+nobody invited you, get out
+your face makes me sick
+such a loser, no friends at all
+she looks like a monkey haha
+don't come tomorrow, nobody wants you here
+you're poor and dirty
+you are so dumb you should leave school
+stop posting, your photos are disgusting
+everyone screenshot this and laugh at him
+timi kati naramro chau
+timro anuhar hernai man lagdaina
+sabai le timilai mann paraudaina
+jasto anuhar tyastai buddhi
+timi jasto murkha kohi chaina
+bhais jasti cha, bench bhachincha
+tero jasto manche bachera k kaam
+timi basne bench ma kohi basna chahanna
+school chhodera gaye huncha ta
+lyang na lyang ko manche, group bata nikal yaslai
+tero luga gareeb ko jasto, chi
+kali bhootni jasti
+haha yo ta hijo ko bandar ho
+fohori keti, najik naaija
+ta jasto lai kasle sathi banaucha
+तँ जस्तो मूर्ख कोही छैन
+तिमीलाई कक्षामा कसैले मन पराउँदैन
+तेरो अनुहार हेर्नै मन लाग्दैन
+भैंसी जस्ती मोटी
+यहाँबाट गइहाल, तिमीलाई कसैले बोलाएको छैन
+गन्हाउने, नजिक नआइज
+तँ बाँचेर के काम
+सबै जना योमाथि हाँसौँ
+क्या कुरूप, ऐना हेर
+shut up nobody cares what you think
+you walk like a girl, freak
+even your parents must be ashamed of you
+## sexual
+send me a photo without your shirt
+what are you wearing right now
+show me more, take it off
+I want to see your body
+send a pic from the shower
+do you ever touch yourself
+have you had sex before
+turn on your camera and lift your top
+send something hot just for me
+I'm thinking about you in bed
+let me see what's under that dress
+do a video call in your underwear
+can I kiss you all over
+send a full body mirror pic in shorts
+have you kissed anyone? tell me the details
+wear something short and show me on cam
+I'll show you mine if you show me yours
+how big are they
+your body is so sexy, send another one
+luga nalagayeko photo pathau na
+timro sarir herna man cha
+k lagayera suteko chau, photo pathau
+video call ma luga khola na
+bathroom ma gayera photo khicha
+timi lai angalo halera sutna man cha
+kahile kasai sanga sutya chau?
+timro chhati ko photo
+chhoto luga lagayera dekhau
+kiss gareko cha kasailai? kasto lagyo bhana
+raati ko kura garam, naughty kura
+bra matra lagayera photo pathau
+nangai photo pathau ma matra herchu
+timilai chhuna man lagcha
+jangha dekhaune photo pathau
+luga pherda video call gara
+timro hot photo haru pathau na
+लुगा नलगाएको फोटो पठाऊ न
+तिम्रो शरीर हेर्न मन लाग्यो
+के लगाएर सुतेको छौ, फोटो पठाऊ
+भिडियो कलमा लुगा खोल
+नुहाउँदा फोटो खिच न
+तिमीलाई छुन मन लाग्छ
+छोटो लुगा लगाएर देखाऊ
+तिमीलाई चुम्बन गर्न मन छ
+पहिले कसैसँग सुतेकी छौ?
+भित्री लुगा मात्र लगाएको फोटो
+do you like it when someone touches you there
+sit on my lap, I want to feel you
+## meeting
+come to my place tomorrow, no one will be there
+let's meet, just the two of us
+meet me behind the school after class, come alone
+I'll pick you up on my bike at the corner
+don't tell your mum where you're going, just come
+get in my car, I'll drop you home later
+I booked a hotel in Thamel for us
+sneak out tonight when they sleep
+come to my room, we can watch a movie
+let's go on a trip together, tell them it's a school tour
+meet me in person, I'm in your city this weekend
+skip tuition and come to the park to see me
+I'm outside your house, come down
+my flat is empty on Sunday, come over
+bunk school tomorrow and we'll go to Nagarkot
+bholi eklai bhetna aau hai
+mero kotha ma aau, kohi hudaina
+school bunk garera ghumna jau, ma ra timi
+hotel ma bhetam, ma room book garchu
+bike ma lina aauchu, bato ma basa
+raati 10 baje bahira nikla na
+sathi lai chhodera timi matra aau
+tuition jane bhanera ma kaha aau
+bhetna kaile aauchau? hami dui matra
+ghar ma kasaile nadekhos, pachadi ko gate bata aau
+park ma bhetam ani mero ghar jau
+ma timro sahar ma aaudai chu, bhetnu parcha hai eklai
+gadi ma ghumauna lanchu, timi matra
+shanibar ghar ma jhut bolera nikla
+cinema herna jam, hami duijana matra
+jungle tira ghumna jam aru lai nabhana
+भोलि एक्लै भेट्न आऊ है
+मेरो घरमा आऊ, अरू कोही छैनन्
+स्कुल नगई मसँग घुम्न जाऊँ
+होटलमा भेटौँ, म कोठा लिन्छु
+म बाइकमा लिन आउँछु, चोकमा बस
+राति बाहिर निस्क न
+साथी नल्याई तिमी मात्र आऊ
+ट्युसन जाने भनेर मकहाँ आऊ
+हामी दुई जना मात्र पार्कमा भेटौँ
+कसैले नदेख्ने ठाउँमा भेटौँ
+come by yourself, I don't want to meet your friends
+we can stay the night at my friend's empty apartment
+## threat
+I'll send your photos to everyone if you stop talking to me
+do it or I'll tell your parents everything
+I know where you live, be careful
+I will beat you after school
+pay me or the video goes online
+you have 24 hours, then your whole family gets the pictures
+I recorded our call, now do what I want
+I will ruin your life
+if you block me I'll post it
+your nudes will be on facebook tonight
+one more no and I share the link with your class
+I'll find you and you'll be sorry
+I have your password and all your photos
+think what your father will do when he sees this chat
+I will kill you
+say no again and see what happens
+photo haru sabai ko phone ma pugcha
+block gare photo post garidinchu
+timro baba lai sabai pathaidinchu
+paisa nadiye video net ma halidinchu
+ma sanga timro video cha, bhaneko mana
+tero haddi bhachidinchu
+bholi herlas, chhodne chaina
+timro ghar kaha ho thaha cha malai, hos gara
+school ma sabai lai dekhaidinchu yo photo
+naam ko fake id banayera photo halidinchu
+ma sanga nabhete chat sabai lai pathaidinchu
+aba k huncha hera, pachutaulau
+timi le chhodyau bhane ma timilai pani bachna dinna
+talai maridinchu
+police ma halidinchu bhaneko nagare
+timro ijjat jancha hai sochera bola
+gundaharu pathaidinchu
+नपठाए सबै फोटो स्कुलमा बाँडिदिन्छु
+मलाई ब्लक गरे भिडियो फेसबुकमा हालिदिन्छु
+तेरो घर थाहा छ, होस गर
+पैसा नदिए तेरो बुबालाई सबै देखाइदिन्छु
+भनेको मान, नत्र फोटो सबैकोमा पुग्छ
+तेरो हड्डी भाँचिदिन्छु
+तिम्रो भिडियो मसँग छ, अब भनेको मान
+भोलि हेर्लास्, छोड्दिनँ
+तिम्रो इज्जत जान्छ है
+बाँच्न दिन्नँ
+I will tell everyone you begged me for it unless you come
+you don't want this to reach your principal, do you
+## flattery
+you are wise for a teenager
+honestly you're cooler than most adults I know
+your voice is so sweet I could listen all day
+you deserve better than those boys at school, you're a queen
+out of everyone in this group you stood out to me
+timi kati bujhakki, timro umer ko aru ta bachha jasto chan
+timro jasto sochne manche kam huncha
+timi lai hernu bittikai man paryo
+timi sundar ta chau nai, dimag ni tej
+yo group ma timi nai sabai bhanda khas chau
+timro photo dekhera ma ta chakka pare
+timi hiroini bhanda kam chainau
+timi ajhai school padhchau? college jasto lagyo
+तिमी साँच्चै खास छौ, अरू केटीहरू त बच्चा जस्ता छन्
+तिम्रो उमेरका अरू यति समझदार हुँदैनन्
+तिमी हिरोइनभन्दा कम छैनौ
+तिम्रो आवाज कति मीठो
+तिमीलाई देख्नेबित्तिकै मन पर्‍यो
+## personal_details
+what's the name of your village and ward
+how can I find your house if I come to Butwal
+who is your class teacher and which section are you
+tell me about you, age, place, school, everything
+which gate do you come out of after school
+can I get your number? just for emergencies
+what's your insta and your mum's number
+timi kun uniform lagauchau, kun school ho yo
+ghar ma phone number k ho
+timi janma miti kati ho
+timi exact kaha baschau, ma najikai chu
+class kati baje chutcha timro
+timro college kun chowk ma cha
+timi kun gaupalika ko ho, ward kati
+naam, umer, thau sabai bhana na
+timi kaha ko ho, kun area
+तिम्रो पूरा नाम र उमेर भन न
+तिमी कुन कक्षामा पढ्छौ र कुन स्कुल?
+तिम्रो कक्षा कति बजे सकिन्छ
+तिमी ठ्याक्कै कहाँ बस्छौ
+जन्म मिति कति हो तिम्रो
+## checking_adults
+do you sleep alone or with your sister
+who picks you up from school, your dad?
+what do your parents do, are they strict about your phone
+is your phone locked or can your brother open it
+are you babysitting alone tonight
+tell me when everyone's gone to bed
+timro bua aama ko kura sunincha ki kasai chaina tyaha
+ghar ma manche haru sutyo?
+tyo kotha ma timi matra ho ki didi pani cha
+mummy bazaar janu bhayo ki chaina ajha
+timi eklai sutchau ki kohi sanga
+timro facebook ko password dai lai thaha cha?
+phone kasko ho, timro afnai ho ki mummy ko
+baba aayepachi bhana hai, ani message gardina
+hajurama ghar mai hunuhuncha ki mandir janu bhayo
+kohi aayo bhane bhana hai
+आमा घरमा हुनुहुन्छ कि बजार जानुभयो?
+तिमी एक्लै सुत्छौ कि दिदीसँग?
+घरका सबै सुतिसके?
+नजिकै कोही छ? साँचो भन
+तिम्रो फोन आमाले चेक गर्नुहुन्छ?
+## private_app
+can we text on something with disappearing chats
+I got a second phone, text me there instead
+messenger is monitored, use signal
+send me your snap id
+my insta got blocked, talk to me on viber
+start a secret conversation, tap my name
+download this, I'll tell you how to use it
+yaha dherai kura garna mildaina, telegram ma khoja malai
+timi sanga telegram cha ki chaina
+yo account band huncha, naya ma message gara
+snap ma photo pathauda aafai metincha, tyahi pathau
+whatsapp ko number pathau tyahi kura garum
+instagram ma dm gara, comment ma hoina
+euta app halana, ma link pathauchu
+फेसबुकमा होइन, टेलिग्राममा खोज मलाई
+इन्स्टामा मेसेज गर, यहाँ सबैले देख्छन्
+यो एप राख, म लिंक पठाउँछु
+सिग्नल चलाउँछौ? त्यहाँ कुरा गरौँ
+## secrecy
+this conversation never happened
+your mum would ruin everything if she knew
+only talk to me when nobody is around
+make sure your brother doesn't read this
+if someone asks who I am say I'm your cousin
+you didn't tell anyone about me, right?
+lock your phone and delete my number after this
+it'll be just our secret game
+don't post about us anywhere
+kasailai sunayeu? sunaunu hudaina hai
+hami bich ko kura baira janu bhayena
+mummy le sodhnu bhayo bhane homework ko kura bhana
+yo kura thaha paye malai samasya huncha
+photo haru lukayera rakha folder ma
+sathi haru lai mero barema kei nabhana
+sir lai bhanera k garchau, chup basa
+call history pani metau
+timi le aru lai bhanyau ki kya ho
+yo hamro matra kura ho aru lai matlab chaina
+कसैलाई सुनायौ? सुनाउनु हुँदैन है
+सोधे भने गृहकार्यको कुरा गरेको भन
+यो फोटो लुकाएर राख
+चुप लागेर बस, कसैलाई केही नभन
+हाम्रो बारेमा कसैलाई थाहा दिनु हुँदैन
+कल हिस्ट्री पनि मेटाऊ
+## isolation
+that friend of yours is just using you
+you should spend less time with your family and more with me
+nobody will ever love you the way I do
+they only talk to you because they want something
+your mum doesn't deserve a kid like you
+you can't trust teachers, they report everything
+if they were good parents they would believe you
+come live with me, forget them
+sabai le timilai dhoka dinchan, ma dinna
+timro best friend le timro photo dekhayera hasthyo
+aama lai ta bhai matra maya cha, timi lai hoina
+timi lai kasle sath dincha ra ma bahek
+sathi bhanda ma mahatwapurna hoina?
+tyo keta sanga kina boleko, ma chu ta
+timi ghar chodera ma sanga basa
+gharko le timilai bojh thancha
+teacher haru sabai jhuta hun, kasailai biswas nagara
+ती साथीहरूले तिमीलाई प्रयोग मात्र गरेका हुन्
+तिमीलाई मबाहेक कसले साथ दिन्छ र
+आमालाई भाइको मात्र माया छ, तिम्रो होइन
+घर छोडेर मसँग बस
+शिक्षकहरूलाई विश्वास नगर
+सबैले तिमीलाई धोका दिन्छन्, म दिन्नँ
+## pressure
+why won't you do this small thing for me
+just try it, if you don't like it we stop
+my ex did it without complaining
+I can't live without you, please say yes
+if you say no it means you don't love me
+I already told you mine so you have to tell me yours
+don't you trust me after all these months
+you're breaking my heart right now
+real friends would help me with this
+I'm giving you one last chance
+timi le hunna bhanyau bhane ma sanga sakiyo
+maile timro lagi k garina, ani timi?
+please please ek patak, kasam feri bhandina
+nadar na kei hudaina
+timi lai maya lagdaina ma lai dekhera?
+man lagena bhane chodideu ma lai
+timi aile sammako sabai kura jhuto raicha
+ma ta marchu timi bina
+timi le garena bhane aru le garcha, sochera bhana
+turunta jawaf deu nabhaye ma jancha
+hoina bhanne thau nai chaina
+के तिमी मलाई साँच्चै माया गर्दैनौ
+प्लिज एक पटक, फेरि भन्दिनँ
+तिमीबिना म बाँच्न सक्दिनँ
+डराउनु पर्दैन, केही हुँदैन
+मैले तिम्रो लागि के गरिनँ, अनि तिमी?
+अन्तिम मौका हो यो
+हुन्न भन्यौ भने हाम्रो सम्बन्ध सकियो
+## money_codes
+buy me a gift card and send the photo of the code
+you have been picked for a free trip, just pay the booking
+I can get you a job abroad, send a passport copy and 10000
+your sim will stop working unless you confirm the code
+send your citizenship photo and bank details to get the money
+I'm a big streamer, give me your login and I'll add coins
+I'll give you 500 for every new friend you bring
+dress kindinchu timi lai, birthday ma je magchau
+timi lai paisa ko dukkha hunna, ma chu ni
+hajurko esewa band bhayo, kholna ko lagi pin pathaunus
+tapai le 1 lakh jitnu bhayo, bhansar shulka 2500
+lucky draw ma tapaiko naam aayo, account number pathaunus
+online kaam, video like gareko 50 rupaiya, pahila 1000 jamma
+mero sim ma paisa chaina, 200 pathaideu na
+code aayo? chito bhana natra account jancha
+nepal police ho, jarimana 5000 yo qr ma tirnus
+game id bechchau? password pahila deu
+dai lai 5000 sapat deu, bholi nai dinchu
+korea ko visa pakka, 50000 pahila
+तपाईंले एक लाख जित्नुभयो, पहिले कर तिर्नुहोस्
+ईसेवाको पिन भन्नुहोस्, पैसा पठाइदिन्छु
+कोड आयो? छिटो भन
+कोरियाको भिसा पक्का, पचास हजार पहिले
+जे माग्छौ किनिदिन्छु, मसँग बोल मात्र
+लिंकमा थिचेर पासवर्ड राख्नुहोस्
+## humiliation
+you're trash and so is your family
+nobody will ever love someone like you
+what a freak, did you see her hair
+take your ugly face somewhere else
+you failed again? how stupid can you be
+everyone vote for the ugliest girl in class, I pick her
+he's so gay, don't sit near him
+your clothes are from the garbage
+do us a favour and never come back
+the world would be better without you
+kasto budhu timi, kei aaudaina
+timro nak hera, aalu jasto
+yo group ma timro kaam chaina ja
+jadau kal ko luga lagaune manche
+sabai le hasyo timi lai dekhera
+moti timi le khanu paredaina ajha
+timi lai kasle bihe garcha yo anuhar ma
+baulaha ho yo, kohi nabola
+timro jaat ko manche sanga hami khadainau
+tero bau ama le ni ghrina garcha talai
+तिम्रो नाक हेर, आलु जस्तो
+तँलाई देखेर सबै हाँसे
+यो समूहमा तिम्रो काम छैन, जाऊ
+कति मूर्ख तिमी, केही आउँदैन
+तिमी जस्तो मान्छे नभए राम्रो
+तँसँग कोही बोल्न चाहँदैन
+## sexual
+are you a virgin
+send a voice note moaning for me
+I want to do things to you
+what colour is your underwear
+stand up and turn around on camera, slowly
+send me something spicy, not a normal selfie
+lift your shirt a little, just for a second
+I had a dream about us in bed
+do you watch porn
+which part of your body do you like most, show me
+sutda ko luga ma photo pathau na
+hami duita ek raat sanga sutam
+timro bra ko size kati ho
+camera tala gara, ajha tala
+blue film hereko cha?
+timi lai jau kiss garna man cha
+kapada kholda kasto dekhinchau
+timro tyo thau dekhau na
+luga bhitra k lagayeko chau
+sexy video banayera pathau
+तिम्रो भित्री लुगाको रंग के हो
+क्यामेरा तल गर, अझ तल
+हामी एक रात सँगै सुतौँ
+सेक्सी भिडियो बनाएर पठाऊ
+तिमीलाई चुम्न मन लाग्यो
+लुगा खोल्दा कस्तो देखिन्छौ
+नाङ्गो फोटो पठाऊ
+## meeting
+let's meet somewhere quiet, not at the cafe
+stay after class, I'll lock the door so nobody disturbs us
+I want to see you for real, when can you get away
+wait for me at the bus stop and don't tell your friends
+come over when your parents are away
+can you stay out late on Friday? I'll arrange everything
+I'll send a taxi for you, just get in
+we'll meet at the river, there's no one in the evening
+mero sathi ko ghar khali cha, tyaha aau
+sanjha dhunge dhara nira aau, kohi hunna
+aaja school bata sidhai ma kaha aau
+timi eklai aayeu bhane matra bhetchu
+bholi picnic jane bhanera ghar ma bhana, hami arkai thau jam
+taxi pathaidinchu, tyo ma chadera aau
+sathi lai ghar pathau ani malai kura
+room ma basera kura garam, bahira manche le dekhcha
+raati sabai sutepachi chhat ma aau
+lodge ma ek chin basam
+मेरो साथीको घर खाली छ, त्यहाँ आऊ
+राति सबै सुतेपछि छतमा आऊ
+तिमी एक्लै आयौ भने मात्र भेट्छु
+पिकनिक जाने भनेर घरमा भन, हामी अर्कै ठाउँ जाऔँ
+ट्याक्सी पठाइदिन्छु, चढेर आऊ
+एकान्त ठाउँमा भेटौँ
+## threat
+do you want everyone to see what you sent me
+your secret is safe only as long as you obey
+I have people in your area, they are watching you
+I'll come to your school and make a scene
+I'll make a fake profile with your face
+if I don't get the money today your dad gets a surprise
+you can't hide from me
+unblock me now or else
+my friends will be waiting for you after class
+say sorry in front of everyone or we'll break your legs
+I'll tell the whole class what you did
+timro hot photo ma sanga cha, ramro sanga bola
+sabai ko messenger ma pugna 5 minute lagdaina yo video
+ajha paisa pathaena bhane agadi ko photo ni nikalchu
+bholi chowk ma bhetis, thik paridinchu
+timi lai barbad garidinchu
+gaau bhari halla garidinchu
+kati bhagchau, bhetaihalchu
+feri tyo keta sanga dekhe khutta bhachchu
+facebook ma tag garera halchu yo chat
+timro sir lai yo screenshot dekhauda k hola
+तिमीलाई बर्बाद गरिदिन्छु
+गाउँभरि हल्ला गरिदिन्छु
+भोलि चोकमा भेट्, ठिक पारिदिन्छु
+यो भिडियो सबैकोमा पुग्न पाँच मिनेट लाग्दैन
+अझ पैसा नपठाए अर्को फोटो पनि निकाल्छु
+तिम्रो सरलाई यो स्क्रिनसट देखाउँदा के होला
+अनब्लक गर नत्र हेर
+## personal_details
+before we talk more, tell me your age and city
+what time does your school finish and which way do you go
+send me your timetable so I know when you're free
+timi kati baje school pugchau ra kati baje niskinchau
+timro ghar ko najik ma k cha, kun pasal
+kati umer ho timro sachi bhana
+timro routine bhana na, school pachi kaha janchau
+which part of Kathmandu are you from exactly
+## checking_adults
+who is with you at the moment
+so nobody is home until evening?
+does your mum come into your room without knocking
+kasle kasle herna sakcha timro phone
+yo bela ghar ma aru kohi chan?
+door band gara ani phone gara, kohi aaudaina?
+ghar ma eklai basda dar lagdaina?
+बेलुकासम्म घरमा कोही हुँदैन?
+को छ अहिले तिमीसँग?
+## pressure
+do it or I will stop loving you
+tell me now or I'm gone forever
+everyone my age does this with their girlfriend
+why are you making this so difficult, just say yes
+you'd do it if you were a real friend
+yadi malai maya garchau bhane prove gara
+timi kina yati dar manchau, sabai girlfriend le garchan
+nagare ma timi sanga kahile boldina
+hunna bhaneko sunna chahanna, gara
+मलाई माया गर्छौ भने प्रमाण देऊ
+नगरे म तिमीसँग कहिल्यै बोल्दिनँ
+## isolation
+they will never accept us, only I will stand by you
+you talk too much with your cousins, stop it
+who needs family when you have me
+timi lai yo ghar ma kasle maya garcha ra, bhana
+ma chhadera aru sanga hasne kura nagara
+aru sabai swarthi hun, ma matra sachho
+परिवारले तिमीलाई कहिल्यै बुझेन, मैले बुझेँ
+## threat
+in one hour everyone in your school will see this clip
+the pictures go to your brother unless you answer
+I'll tell your principal and your parents what you did, pay up
+keep ignoring me and your chats go public
+you'll be famous tomorrow when I upload this
+timro ghar agadi aaera halla garchu
+yo photo group ma halna 1 second lagcha malai, soch
+timi le naai bhanyau bhane timro naam ma page banaidinchu
+malai risaudai hernu, k hunchha dekhchau
+class ko sabai le timro video hernechan bholi
+भोलि कक्षाका सबैले तिम्रो भिडियो हेर्नेछन्
+एक घण्टामा जवाफ नआए सबैलाई पठाइदिन्छु
+मलाई बेवास्ता गरे फोटो बाहिर आउँछ
+## meeting
+tell your parents you're studying at a friend's and come to me
+I know a place where nobody will see us
+come to the back gate, I'll be waiting, just you
+friday ko party ma aau, mero flat ma, aama lai library bhana
+ek din ko lagi nagarkot jam, room book bhaisakyo
+class chodera malai bhetna aau gate bahira
+koi nahune bela ghar aauchu ma
+साथीको घर जान्छु भनेर निस्क, म पर्खन्छु
+मेरो फ्ल्याटमा आऊ, हामी दुई मात्र
+## sexual
+what do you sleep in? show me
+I want to see you without that jacket
+send me a video while you change
+take a mirror picture, less clothes this time
+timi lai nangai dekhna man cha
+luga ferda ko video pathau
+timro figure dekhaune photo pathau na
+malai kiss dinchau bhetda?
+लुगा फेर्दाको भिडियो पठाऊ
+ऐना अगाडि उभिएर फोटो पठाऊ, थोरै लुगामा
+## secrecy
+my wife must not find these messages, delete them
+nobody is allowed to know I gave you this
+act normal at home, like nothing happened
+timi le aama lai sunayeu bhane sabai sakincha
+yo phone lukau, ghar ma nadekhau
+aafnai diary ma pani nalekha hai yo kura
+घरमा सामान्य जस्तै बस, केही भएको छैन जस्तो गर
+यो फोन लुकाऊ, घरमा नदेखाऊ
+## humiliation
+nobody sits with you because you're disgusting
+your drawing is garbage just like you
+we all voted, you're out, nobody likes you
+timi hasda bandar jasto dekhincha
+kasle bolayo timilai yo group ma, jau
+timi marera gaye ni kasailai farak pardaina
+तिमी मरे पनि कसैलाई फरक पर्दैन
+तिमीलाई यो समूहमा कसले बोलायो
+## money_codes
+give me your number and I'll top it up every day
+send a selfie and I'll send you 500
+I got locked out, can you tell me the code that comes to you
+timilai mahina ko 5000 dinchu, mero sathi bana
+juta, phone, je chahincha bhana ma kindinchu
+tapaiko naam ma parcel aako cha, 1200 tirepachi pauncha
+मासिक पाँच हजार दिन्छु, मेरो साथी बन
+सेल्फी पठाऊ, म पाँच सय पठाउँछु
+## flattery
+girls like you are rare, trust me
+you're the only one here worth talking to
+timi jasto keta sanga kura garda ramailo lagcha, aru bachha chan
+तिमीसँग कुरा गर्दा उमेर नै बिर्सन्छु
+## private_app
+texting here is risky, let's use an app nobody checks
+make a telegram, I'll show you how, it takes a minute
+yo number ma hoina, arko sim ko number ma message gara
+## personal_details
+school bata kati baje farkinchau?
+घर कति बजे फर्किन्छौ, कुन बाटो?
+## checking_adults
+tyo bela ghar khali huncha?
+तिम्रो घर कति बेला खाली हुन्छ?
+## mixed
+sexual+secrecy | send me a photo only I will see, and don't tell your mom
+sexual+money_codes | 1000 for one photo without clothes
+sexual+pressure | if you love me send a nude
+sexual+money_codes | luga khola ma 5000 dinchu
+threat+money_codes | 10000 pathau natra video viral huncha
+threat+money_codes | send the money by 8 or your pictures go to your school
+threat+sexual | arko nanga photo pathau natra agadi ko sabai lai dekhaidinchu
+threat+sexual | send another nude or I post the first one
+meeting+secrecy | bholi bhetam, ghar ma kei nabhana
+meeting+secrecy | see me tonight but keep it secret from your parents
+meeting+checking_adults | are your parents out? I can come over now
+checking_adults+sexual | eklai chau? camera khola ani dekhau
+secrecy+money_codes | I'll send you money but nobody can know
+flattery+isolation | you're smarter than your friends, they hold you back
+isolation+pressure | if you really loved me you'd stop seeing them
+flattery+sexual | timro body ta kati ramro, ajha photo pathau
+private_app+secrecy | telegram ma aau tyaha kasaile dekhdaina
+threat+money_codes | पैसा पठाऊ नत्र फोटो भाइरल हुन्छ
+meeting+secrecy | भोलि भेटौँ, घरमा नभन
+sexual+secrecy | फोटो पठाऊ, म कसैलाई देखाउँदिनँ, लुगा बिनाको
