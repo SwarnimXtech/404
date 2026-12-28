@@ -1,5 +1,7 @@
 # Sajag
 
+Live Preveiew at : https://sajag.smartlearner3693.workers.dev/
+
 A private second opinion on a worrying chat, for teenagers in Nepal.
 _Understand the warning signs. Protect yourself online._
 
